@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        {% block title %}{% endblock title %} - School System
+    </title>
+</head>
+<body>
+    <header>
+        Hello, World!
+    </header>
+    
+    <main>
+        {% block content %}
+            This is the main content:
+        {% endblock content %} 
+    </main>
+    
+    <footer>
+        &copy; 2025 School System
+    </footer>
+</body>
+</html>
