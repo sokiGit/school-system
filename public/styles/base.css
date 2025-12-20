@@ -1,0 +1,94 @@
+@import url("/public/styles/colors.css");
+
+:root {
+    font-family: sans-serif;
+
+    background-color: var(--c-body-background, #222);
+    color: var(--c-text-normal, #fff);
+
+    color-scheme: light dark;
+}
+
+*:focus-visible {
+    outline: dashed 2px var(--c-primary, #3939ff);
+    outline-offset: 1px;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-flow: row wrap;
+    box-sizing: border-box;
+    width: 100vw;
+    height: 2rem;
+    align-items: center;
+    gap: 1rem;
+    background-color: var(--c-menu-main-background);
+
+    & > menu {
+        display: flex;
+        flex-flow: row wrap;
+
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        & > li > a {
+            height: 2rem;
+            padding-inline: 1rem;
+            text-decoration: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--c-text-normal);
+            &:visited {
+                color: var(--c-text-normal);
+            }
+            &:hover {
+                color: var(--c-text-highlight)
+            }
+        }
+    }
+}
+
+footer {
+    box-sizing: border-box;
+    width: 100vw;
+    height: fit-content;
+    padding: 2rem;
+    background-color: var(--c-menu-main-background);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: .125ch;
+    color: var(--c-text-link);
+    &:hover {
+        color: var(--c-text-link-hover);
+    }
+    &:visited {
+        color: var(--c-text-link-visited);
+    }
+    &.external-link::after {
+        content: '';
+        position: relative;
+        right: 0;
+        top: 0;
+        background-color: currentColor;
+        mask-image: url(/public/icons/external-link.svg);
+        mask-size: contain;
+        mask-repeat: no-repeat;
+        width: 1ch;
+        height: 1ch;
+    }
+}

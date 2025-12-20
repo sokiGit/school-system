@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% block head %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/public/styles/base_error.css">
+    <title>
+        Error {{ status_code }} - School System
+    </title>
+    {% endblock head %}
+</head>
+<body>
+    <main>
+        <img src="https://http.cat/{{ status_code }}" alt="http.cat image">
+        <h1>Error {{ status_code }}</h1>
+        <h2>{{ status_message }}</h2>
+        <p>
+            Sorry, an error occured.
+        </p>
+        <p>
+            {% block long_description %}
+            There is no further information about this error.
+            {% endblock long_description %}
+        </p>
+        <p>
+            Go <a href="/">home</a>.
+        </p>
+    </main>
+</body>
+</html>

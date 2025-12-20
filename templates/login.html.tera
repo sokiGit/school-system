@@ -1,0 +1,29 @@
+{% extends "base" %}
+{% block head %}
+    {{ super() }}
+    <link rel="stylesheet" href="/public/styles/login.css">
+{% endblock head %}
+{% block title%}Log in{% endblock title%}
+{% block content %}
+ <form id="login-box" action="/login" method="post">
+    <h1>Log into an account</h1>
+
+    <div class="form-label-input-combo">
+        <label for="usr">Username</label>
+        <input type="text" placeholder="Username" name="usr" id="usr">
+    </div>
+
+    <div class="form-label-input-combo">
+        <label for="pwd">Password</label>
+        <input type="password" placeholder="Password" name="pwd" id="pwd">
+    </div>
+        
+    <div>
+        <input type="submit" value="Log in" id="submit-button">
+    </div>
+    
+    <span>
+        Click here to <a href="/register">register an account</a>.
+    </span>
+ </form>
+{% endblock content %}

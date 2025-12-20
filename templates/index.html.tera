@@ -1,5 +1,6 @@
 {% extends "base" %}
+{% block title %}Home{% endblock title %}
 {% block content %}
 {{ super() }}
-<h1>Hello, World!</h1>
+This is the home page of the school system.
 {% endblock content %}

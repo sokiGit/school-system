@@ -1,25 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    {% block head %}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/public/styles/base.css">
     <title>
         {% block title %}{% endblock title %} - School System
     </title>
+    {% endblock head %}
 </head>
 <body>
     <header>
-        Hello, World!
+        <span>
+            School System
+        </span>
+        <menu>
+            <li>
+                <a href="/">Home</a>
+            </li>
+            <li>
+                <a href="/my-account">My Account</a>
+            </li>
+        </menu>
     </header>
     
     <main>
         {% block content %}
-            This is the main content:
         {% endblock content %} 
     </main>
     
     <footer>
-        &copy; 2025 School System
+        <div id="footer-copy">
+            &copy; 2025 sokiGit
+        </div>
+        <div id="footer-license">
+            Published <a class="external-link" href="https://github.com/sokiGit/school-system" target="_blank">on Github</a> under the <a class="external-link" href="https://github.com/sokiGit/school-system/blob/main/LICENSE" target="_blank">MIT License</a>.
+        </div>
     </footer>
 </body>
 </html>

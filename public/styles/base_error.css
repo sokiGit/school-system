@@ -1,0 +1,29 @@
+@import url("/public/styles/colors.css");
+
+:root {
+    font-family: sans-serif;
+
+    background-color: var(--c-body-background, #000);
+    color: var(--c-text-normal);
+}
+
+main {
+    width: fit-content;
+    height: fit-content;
+    text-align: center;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+a {
+    color: var(--c-text-link);
+    &:hover {
+        color: var(--c-text-link-hover);
+    }
+    &:visited {
+        color: var(--c-text-link-visited);
+    }
+}
