@@ -28,7 +28,7 @@ fn my_account() -> Redirect {
 }
 
 #[catch(default)]
-fn catch_default(status: Status, req: &Request) -> Template {
+fn catch_default(status: Status, _: &Request) -> Template {
     Template::render(
         "base_error",
         context! {
