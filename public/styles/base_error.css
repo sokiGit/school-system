@@ -4,7 +4,7 @@
     font-family: sans-serif;
 
     background-color: var(--c-body-background, #000);
-    color: var(--c-text-normal);
+    color: var(--c-text-normal, #fff);
 }
 
 main {
